@@ -1,0 +1,24 @@
+defaults:
+  interval_seconds: 10
+  jitter_fraction: 0.2
+  timeout_seconds: 60
+  max_retries_per_sample: 5
+  circuit_breaker_seconds: 3600
+  temperature: 0.0
+  extra_body: {}
+
+sites:
+  - name: site_a
+    base_url: https://api-site-a.example.com/v1
+    model: closed-llm-model-name
+    api_key_env: SITE_A_API_KEY
+
+  - name: site_b
+    base_url: https://api-site-b.example.com/v1
+    model: closed-llm-model-name
+    api_key_env: SITE_B_API_KEY
+
+  - name: site_c
+    base_url: https://api-site-c.example.com/v1
+    model: closed-llm-model-name
+    api_key_env: SITE_C_API_KEY

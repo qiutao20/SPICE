@@ -1,0 +1,31 @@
+data:
+  dataset_path: ../data/mydataset.5000.pickle.gz
+  max_rounds: null
+  synthetic_samples: 256
+  synthetic_labels: 32
+
+bandit:
+  batch_size: 32
+  rank: 50
+  init_lr: 0.33
+  tzero: 100000
+  epsilon: 1.0
+  epsilon_tzero: 10
+  context_scale: 0.00003
+  linucb_alpha: 0.25
+  legacy_linucb_alpha: 50.0
+  device: auto
+
+hints:
+  hint_distribution: null
+  bm25_hint_distribution: hints/bm25_hint_distributions.npz
+  lambda_hint: 0.10
+  epsilon_prior: 1.0e-8
+
+chen:
+  corral_eta: 0.05
+  corral_min_prob: 0.2
+  chen_predictions: null
+
+output:
+  output_dir: results
